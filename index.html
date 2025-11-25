@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rock Paper Scissors - A fun and interactive game with stunning visuals">
+    <title>Rock Paper Scissors - Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Rock Paper Scissors</h1>
+            <p class="subtitle">Choose your weapon wisely!</p>
+        </header>
+
+        <div class="score-board">
+            <div class="score-item">
+                <span class="score-label">Your Score</span>
+                <span class="score-value" id="playerScore">0</span>
+            </div>
+            <div class="score-divider"></div>
+            <div class="score-item">
+                <span class="score-label">CPU Score</span>
+                <span class="score-value" id="cpuScore">0</span>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <div class="choices">
+                <button class="choice-btn" data-choice="rock">
+                    <div class="choice-icon">✊</div>
+                    <span class="choice-name">Rock</span>
+                </button>
+                <button class="choice-btn" data-choice="paper">
+                    <div class="choice-icon">✋</div>
+                    <span class="choice-name">Paper</span>
+                </button>
+                <button class="choice-btn" data-choice="scissor">
+                    <div class="choice-icon">✌️</div>
+                    <span class="choice-name">Scissors</span>
+                </button>
+            </div>
+
+            <div class="result-container" id="resultContainer">
+                <div class="battle-display">
+                    <div class="player-choice-display">
+                        <span class="display-label">You chose</span>
+                        <div class="display-icon" id="playerChoiceIcon"></div>
+                        <span class="display-name" id="playerChoiceName"></span>
+                    </div>
+                    <div class="vs-divider">VS</div>
+                    <div class="cpu-choice-display">
+                        <span class="display-label">CPU chose</span>
+                        <div class="display-icon" id="cpuChoiceIcon"></div>
+                        <span class="display-name" id="cpuChoiceName"></span>
+                    </div>
+                </div>
+                <div class="result-message" id="resultMessage"></div>
+                <button class="play-again-btn" id="playAgainBtn">Play Again</button>
+            </div>
+        </div>
+
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-value" id="wins">0</span>
+                <span class="stat-label">Wins</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value" id="losses">0</span>
+                <span class="stat-label">Losses</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-value" id="ties">0</span>
+                <span class="stat-label">Ties</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
